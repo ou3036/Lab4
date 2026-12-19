@@ -77,5 +77,5 @@ if __name__ == "__main__":
     print(Carre(4, 4))
 
     c = CercleColore(3)
-    c.definir_couleur("bleu")
+    c.definir_couleur("rouge")
     c.afficher_colore()
